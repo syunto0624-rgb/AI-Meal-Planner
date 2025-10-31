@@ -1,0 +1,5 @@
+{
+  "name": "AI Meal Planner",
+  "description": "An application that automatically suggests meal menus based on user-inputted genre, allergies, and nutritional requirements like calories. Perfect for when you don't want to think about meal planning or nutrition management.",
+  "requestFramePermissions": []
+}
